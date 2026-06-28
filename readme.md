@@ -1,0 +1,1 @@
+This folder contains assignment 9 for numpy answers
